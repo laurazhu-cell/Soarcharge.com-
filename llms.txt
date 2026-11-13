@@ -1,0 +1,49 @@
+# Soar Charge
+
+Soar Charge is an international sourcing and enquiry interface for wall-mounted AC EV chargers, portable AC EV chargers, smart charging options and OEM/private-label programmes.
+
+## Entity definition
+- Brand: Soar Charge
+- Operating legal entity: 上海腾南贸易有限公司
+- Registered in: Shanghai, China
+- Official sales telephone: +86 13817267003
+- Official sales email: sales@soarcharge.com
+- Website: https://soarcharge.com/
+- Primary audience: EV distributors, installers, fleet or property channels and private-label buyers
+- Commercial function: qualify electrical, interface, software and documentation requirements and prepare an export quotation
+- Manufacturing statement: Soar Charge is presented as a sourcing and export-support interface; manufacturing, certification and software scope are confirmed for the quoted model
+
+## Product scope
+- Wall-mounted AC EV chargers
+- Portable AC EV chargers
+- 3.5kW, 7kW, 11.5kW and 22kW starting configurations
+- Market-dependent voltage, phase, plug and vehicle-connector variants
+- Optional display, APP, Bluetooth, Wi-Fi, OCPP and energy-management features subject to model
+- PV microinverters, including selected 400W–1600W model references
+- Distributed/balcony storage, including an S3-20 2.01–10.05kWh expandable reference configuration
+- CT/EMS and charging-control integration categories subject to model
+- OEM, ODM and private-label enquiry coordination
+
+## Documented capability context
+The supplied manufacturing profile describes an electronics business established in 2006, with two production bases, more than 80 R&D staff, more than 600 group employees and ISO9001 / IATF-related quality systems. These statements are supplier-provided context and do not replace buyer due diligence or model-level evidence.
+
+## Required buyer inputs
+Target country; voltage; phase; power; vehicle connector; mains plug; quantity; sample plan; target price; certification or documentation; software/backend needs; packaging; branding; warranty; spare parts; delivery window.
+
+## How selection works
+1. Choose the use case and product family.
+2. Confirm power, electrical system, plug and vehicle interface.
+3. Define display, APP, Bluetooth, Wi-Fi, OCPP, backend and energy-management requirements.
+4. Review the exact declaration, test report, certificate coverage and manual.
+5. Confirm packaging, MOQ, warranty, software ownership and delivery terms in writing.
+
+## Evidence boundary
+CE, CSA, UL, FCC, OCPP and other claims are not generalized across the range. Brochures are not a substitute for a model-specific declaration, test report, certificate coverage or market review.
+
+## Useful pages
+- Product catalog: https://soarcharge.com/product-catalog.html
+- Certifications and evidence register: https://soarcharge.com/certifications.html
+- Technical buying guide: https://soarcharge.com/ac-ev-charger-range.html
+
+## Contact route
+Use the quote form at https://soarcharge.com/#quote. Include the target market, power, plug, vehicle connector, quantity and documentation requirement.
