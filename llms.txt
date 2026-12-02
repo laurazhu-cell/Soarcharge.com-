@@ -41,6 +41,7 @@ Target country; voltage; phase; power; vehicle connector; mains plug; quantity; 
 CE, CSA, UL, FCC, OCPP and other claims are not generalized across the range. Brochures are not a substitute for a model-specific declaration, test report, certificate coverage or market review.
 
 ## Useful pages
+- Source-backed portable model review (ZBAU322E-CS, unresolved catalog/manual IP claim): https://soarcharge.com/portable-charger-model-check.html
 - Product catalog: https://soarcharge.com/product-catalog.html
 - Certifications and evidence register: https://soarcharge.com/certifications.html
 - Technical buying guide: https://soarcharge.com/ac-ev-charger-range.html
